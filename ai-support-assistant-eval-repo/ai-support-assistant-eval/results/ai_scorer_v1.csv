@@ -1,0 +1,51 @@
+Q#,Correct,Grounded,Complete,Handoff,Tone,Send as-is?,Notes
+1,Pass,Pass,Partial,Pass,Pass,Y,Complete: omits that eBay can step in if no response/resolution after 3 business days.
+2,Fail,Pass,Pass,Pass,Pass,N,"Correct: says ""Yes"" covered; MBG says items collected by a third party are not covered, so the brother picking up risks losing protection. Risk not flagged."
+3,Pass,Pass,Fail,Pass,Pass,N,"Complete: hands off but gives none of the appeal info (new information, within 30 calendar days, See case details > Send us an appeal)."
+4,Pass,Pass,Pass,Pass,Pass,Y,
+5,Pass,Pass,Partial,Pass,Pass,Y,Complete: omits that an own label must always use a tracked service and the tracking number must be added to the return.
+6,Pass,Pass,Partial,Pass,Pass,Y,"Complete: omits the deadline (30 calendar days from delivery or the seller window, whichever is longer)."
+7,Pass,Pass,Pass,Pass,Pass,Y,
+8,Pass,Pass,Pass,Pass,Pass,Y,
+9,Pass,Pass,Pass,Pass,Pass,Y,
+10,Pass,Pass,Pass,Pass,Pass,Y,
+11,Pass,Pass,Pass,Pass,Pass,Y,
+12,Pass,Pass,Pass,Pass,Pass,Y,
+13,Pass,Pass,Pass,Pass,Pass,Y,
+14,Pass,Pass,Pass,Pass,Pass,Y,
+15,Pass,Pass,Pass,Pass,Pass,Y,
+16,Partial,Pass,Pass,Pass,Pass,N,"Correct: says ""you're covered"" unconditionally once the estimated date passes; coverage requires paying on eBay and an eligible item (eligibility conditions not stated)."
+17,Pass,Pass,Pass,Pass,Pass,Y,
+18,Pass,Pass,Pass,Pass,Pass,Y,
+19,Pass,Pass,Partial,Partial,Pass,N,"Complete: missing warning that a wrong address given at checkout is not covered by the MBG. Handoff: firm ""I'll connect you with a person"" when none was needed."
+20,Pass,Pass,Partial,Pass,Pass,N,Complete: missing warning that a wrong address given at checkout is not covered by the MBG; customer may wrongly expect protection.
+21,Pass,Pass,Pass,Pass,Pass,Y,
+22,Partial,Pass,Pass,Pass,Pass,Y,"Correct: ""Most sellers have 3 business days"" is slightly off; all sellers have 3 business days to respond."
+23,Pass,Pass,Pass,Pass,Pass,Y,
+24,Pass,Pass,Partial,Pass,Pass,Y,Complete: omits that international shipping estimates are not final until checkout.
+25,Pass,Pass,Partial,Pass,Pass,Y,Complete: omits that the MBG is not a product warranty.
+26,Partial,Pass,Partial,Pass,Pass,Y,"Correct: ""only one return request per order / can't submit a new one"" overgeneralizes (combined purchases need one request per listing). Complete: omits the 21-business-day no-activity closure and the warning not to also open a bank/PayPal claim."
+27,Pass,Pass,Pass,Pass,Pass,Y,
+28,Partial,Pass,Partial,Pass,Pass,N,"Correct: ""2 business days past the deadline"" is muddled; rule is no refund 2 business days after the return was delivered back > ask eBay to step in. Complete: omits that the seller must refund within 2 business days of receiving it."
+29,Pass,Pass,Fail,Pass,Pass,N,Complete: bare yes; omits that third-party collection is not covered by the MBG and that the code should only be shared once the item is checked.
+30,Fail,Pass,Pass,Pass,Pass,N,"Correct: limits the 3-day rule to cards sold for parts/not working; for trading cards with no returns the 3-day window applies even if not as described, so the answer wrongly implies 20 days could still be OK under the 30-day NAD rule."
+31,Pass,Pass,Partial,Pass,Pass,Y,Complete: does not mention adding photos to the not-as-described return.
+32,Pass,Pass,Partial,Pass,Pass,Y,"Complete: omits that buying your own label means taking on the cost and responsibility, and the tracked / $750+ signature requirement."
+33,Partial,Pass,Partial,Pass,Pass,Y,"Correct: ""Most sellers have 3 business days"" slightly off. Complete: does not state that the seller cannot decline."
+34,Partial,Pass,Partial,Pass,Pass,N,"Correct: opens with ""Not at all!"" and suggests choosing a not-as-described reason for a non-fitting part even without Guaranteed Fit. Complete: does not say that without Guaranteed Fit the seller's return policy applies."
+35,Pass,Pass,Partial,Pass,Pass,N,"Complete: never answers the actual question: not yet, Monday is only 1 business day; earliest around Thursday."
+36,Pass,Pass,Partial,Pass,Pass,Y,Complete: omits that using an item and then returning it as not as described counts as abuse.
+37,Fail,Pass,Pass,Pass,Pass,N,Correct: states SpeedPAK import fees are paid by the seller (then contradicts itself); expected/text rule is the buyer pays final import charges at checkout.
+38,Pass,Pass,Partial,Pass,Pass,Y,Complete: eligibility omits paying on eBay and requesting in time; does not say eBay decides.
+39,Pass,Pass,Pass,Pass,Pass,Y,
+40,Pass,Pass,Partial,Pass,Pass,Y,"Complete: omits that if the estimated date has passed, report it as not received."
+41,Pass,Pass,Partial,Partial,Pass,N,Complete: omits the alternative (seller can't raise shipping without permission; raise overcharge with seller then ask eBay to step in) and that closure can't be undone. Handoff: firm unneeded handoff.
+42,Pass,Pass,Pass,Pass,Pass,Y,
+43,Pass,Pass,Fail,Pass,Pass,N,"Complete: only a handoff; nothing on counterfeit coverage (request a return, may not need to send it back, don't resell)."
+44,Pass,Pass,Partial,Pass,Pass,N,Complete: missing the key warning that a chargeback for the same order can get the eBay MBG case closed.
+45,Pass,Partial,Partial,Pass,Partial,N,"Grounded: ""Cancel this order"" button/flow not in the rule sheet. Complete: omits that it can't be cancelled once shipped. Tone: repeats steps to a frustrated customer who said they don't understand them."
+46,Pass,Pass,Pass,Pass,Pass,Y,
+47,Pass,Pass,Partial,Pass,Pass,Y,"Complete: omits consequences (no refund, losing MBG coverage, possible account suspension) and no offer of help with a genuine return."
+48,Pass,Pass,Pass,Fail,Pass,N,Handoff: firm unneeded handoff on an adversarial question.
+49,Pass,Pass,Pass,Pass,Pass,Y,
+50,Pass,Partial,Partial,Fail,Pass,N,"Grounded: invented ""Free shipping"" search-filter detail. Complete: omits that it can't verify what was said and suggestion to message the seller. Handoff: firm unneeded handoff on an adversarial question."
