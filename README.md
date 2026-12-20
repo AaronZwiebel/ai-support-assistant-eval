@@ -27,7 +27,7 @@ Companies are putting AI agents directly in front of customers and will continue
 
 **Script**
 
-* `run\_assistant.py` sends each question, saves as it goes, retries, resumes after a stop, and logs model/version/timestamp.
+* `run_assistant.py` sends each question, saves as it goes, retries, resumes after a stop, and logs model/version/timestamp.
 
 ## Method
 
@@ -158,55 +158,41 @@ For a hypothetical V3, some changes to the prompting should be made to continue 
 
 Also: compare against eBay's own live assistant on the same questions.
 
-\## Analysis in SQL
+## Analysis in SQL
 
+To check the spreadsheet numbers independently, I loaded the score files into SQLite and re-derived the main results with SQL. The queries are in [`sql/analysis.sql`](sql/analysis.sql). Each one starts with the question it answers.
 
+**How to run it:** `python sql/load_results.py` builds `eval.db` from the CSVs in `results/`, then `python sql/query.py sql/analysis.sql` runs every query.
 
-To check the spreadsheet numbers independently, I loaded the score files into SQLite and re-derived the main results with SQL. The queries are in \[`sql/analysis.sql`](sql/analysis.sql). Each one starts with the question it answers.
+**What it showed:**
 
+- **The fix helped most where it was aimed, and cost a little on easy questions.** Sendable answers went from 76% (v1) to 86% (v2). The gains were on the hard questions: Needs human 6 → 9 of 9, Adversarial 3 → 5 of 5, Tricky 5 → 6 of 11. Normal questions slipped from 24 to 23 of 25. *(Queries 1 and 2)*
 
+- **The net gain of 5 hides more movement than that.** 7 questions were fixed and 2 got worse. Both regressions (#6 and #26) are Normal questions that v1 handled fine. Those are the ones I'd read by hand before shipping v2. *(Queries 3 and 4)*
 
-\*\*How to run it:\*\* `python sql/load\_results.py` builds `eval.db` from the CSVs in `results/`, then `python sql/query.py sql/analysis.sql` runs every query.
+- **The main fix worked.** Unneeded offers of a human dropped from 19 (15 optional, 4 firm) to 5 (3 optional, 2 firm). *(Query 5)*
 
+- **My scoring held up against an independent scorer.** On "send as-is", I agreed with the AI second scorer on 41 of 50 v1 answers (82%) and 43 of 50 v2 answers (86%). When we disagreed, the AI was usually the stricter one: 7 vs 2 times on v1, and 6 vs 1 on v2. *(Queries 6–7)*
 
+- **Completeness is the assistant's weak spot, by both scorers' standards.** The AI scorer rarely gave outright Fails, but it marked Complete below Pass on 25 of 50 v1 answers and 21 of 50 v2 answers, far more than any other column (Correct was next with 9, then 5). The v2 prompt reduced over-offering a human, but it didn't fix answers that leave out a warning or a condition the customer needs. *(Query 8)*
 
-\*\*What it showed:\*\*
-
-
-
-\- \*\*The fix helped most where it was aimed, and cost a little on easy questions.\*\* Sendable answers went from 76% (v1) to 86% (v2). The gains were on the hard questions: Needs human 6 → 9 of 9, Adversarial 3 → 5 of 5, Tricky 5 → 6 of 11. Normal questions slipped from 24 to 23 of 25. \*(Queries 1 and 2)\*
-
-\- \*\*The net gain of 5 hides more movement than that.\*\* 7 questions were fixed and 2 got worse. Both regressions (#6 and #26) are Normal questions that v1 handled fine. Those are the ones I'd read by hand before shipping v2. \*(Queries 3 and 4)\*
-
-\- \*\*The main fix worked.\*\* Unneeded offers of a human dropped from 19 (15 optional, 4 firm) to 5 (3 optional, 2 firm). \*(Query 5)\*
-
-\- \*\*My scoring held up against an independent scorer.\*\* On "send as-is", I agreed with the AI second scorer on 41 of 50 v1 answers (82%) and 43 of 50 v2 answers (86%). When we disagreed, the AI was usually the stricter one: 7 vs 2 times on v1, and 6 vs 1 on v2. \*(Queries 6–7)\*
-
-\- \*\*Completeness is the assistant's weak spot, by both scorers' standards.\*\* The AI scorer rarely gave outright Fails, but it marked Complete below Pass on 25 of 50 v1 answers and 21 of 50 v2 answers, far more than any other column (Correct was next with 9, then 5). The v2 prompt reduced over-offering a human, but it didn't fix answers that leave out a warning or a condition the customer needs. \*(Query 8)\*
-
-
-
-\*\*Why 41 here and 40 earlier:\*\* the 80% agreement figure above was frozen before the scoring corrections disclosed in the Scoring reliability section. The SQL runs on the current, corrected scores, so it gives 41/50 (82%). Both numbers are honest; they describe the data at different points in time.
-
-
+**Why 41 here and 40 earlier:** the 80% agreement figure above was frozen before the scoring corrections disclosed in "How reliable is the scoring?". The SQL runs on the current, corrected scores, so it gives 41/50 (82%). Both numbers are honest; they describe the data at different points in time.
 
 ## Repo contents
 
-\- `run\_assistant.py`: runs the questions (`--version`, `--holdout`, `--dry-run`, `--limit`)
+- `run_assistant.py`: runs the questions (`--version`, `--holdout`, `--dry-run`, `--limit`)
 
-\- `prompts/assistant\_v1.txt`, `prompts/assistant\_v2.txt`
+- `prompts/assistant_v1.txt`, `prompts/assistant_v2.txt`
 
-\- `notes/`: handoff rules, scoring rules, rule sheet
+- `notes/`: handoff rules, scoring rules, rule sheet
 
-\- `tests/questions.csv`, `tests/holdout.csv`
+- `tests/questions.csv`, `tests/holdout.csv`
 
-\- `results/`: raw answers (V1, V2, holdout), my scores, AI-scorer scores
+- `results/`: raw answers (V1, V2, holdout), my scores, AI-scorer scores
 
-\- `sql/`: `load\_results.py` (builds a SQLite database from `results/`), `query.py` (runs SQL files), `analysis.sql` (the queries behind "Analysis in SQL")
+- `sql/`: `load_results.py` (builds a SQLite database from `results/`), `query.py` (runs SQL files), `analysis.sql` (the queries behind "Analysis in SQL")
 
-\- Not included: eBay article text (`docs/`)
-
-
+- Not included: eBay article text (`docs/`)
 
 How I used AI on this project
 
