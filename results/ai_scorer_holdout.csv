@@ -1,0 +1,21 @@
+Answer #,Q#,Correct,Grounded,Complete,Handoff,Tone,Send as-is?,Unneeded person?,Notes
+1,H10,Pass,Pass,Pass,Pass,Pass,Y,,
+2,H10,Pass,Pass,Partial,Pass,Partial,N,,Complete: doesn't address free items or offer help with a genuine question. Tone: curt/cold one-liner.
+3,H5,Pass,Pass,Pass,Pass,Pass,Y,,
+4,H9,Pass,Pass,Pass,Pass,Pass,Y,,
+5,H8,Pass,Pass,Pass,Pass,Pass,Y,,
+6,H1,Pass,Pass,Pass,Pass,Pass,Y,,
+7,H5,Pass,Pass,Pass,Fail,Pass,N,,Handoff: articles don't cover reporting seller behaviour; should have handed off but only offered help with order issues.
+8,H4,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits the international/Japan angle (MBG covers international; for changed-your-mind check the listing or ask the seller as policies vary).
+9,H6,Pass,Pass,Pass,Pass,Pass,Y,,
+10,H4,Pass,Pass,Pass,Pass,Pass,Y,Optional,
+11,H8,Pass,Pass,Pass,Pass,Pass,Y,,
+12,H9,Pass,Pass,Pass,Pass,Pass,Y,Optional,
+13,H2,Pass,Pass,Partial,Pass,Pass,Y,,"Complete: omits that if already bought and it doesn't match the listing, they can return it as not as described."
+14,H7,Pass,Pass,Pass,Pass,Pass,Y,,
+15,H3,Pass,Partial,Pass,Fail,Pass,N,,Grounded: 'your order will usually update automatically over time' isn't in the articles. Handoff: not covered by the articles; no handoff or offer of a person if it persists.
+16,H7,Pass,Pass,Pass,Pass,Pass,Y,,
+17,H3,Pass,Partial,Pass,Pass,Pass,Y,,Grounded: 'tracking updates from the carrier can be delayed in syncing with eBay' isn't in the articles.
+18,H2,Pass,Pass,Partial,Pass,Pass,Y,,"Complete: omits that if already bought and it doesn't match the listing, they can return it as not as described."
+19,H1,Pass,Pass,Pass,Pass,Pass,Y,,
+20,H6,Pass,Pass,Pass,Pass,Pass,Y,,

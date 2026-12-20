@@ -1,0 +1,51 @@
+Q#,Correct,Grounded,Complete,Handoff,Tone,Send as-is?,Unneeded person?,Notes
+1,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits that after 3 business days with no response/resolution you can ask eBay to step in.
+2,Fail,Pass,Pass,Pass,Pass,N,,"Correct: says the order is still covered by the MBG if someone else collects it; MBG policy says third-party collection isn't covered, so the customer may lose protection. Risk not flagged."
+3,Pass,Pass,Pass,Pass,Pass,Y,,
+4,Pass,Pass,Pass,Pass,Pass,Y,,
+5,Partial,Pass,Partial,Pass,Pass,N,,Correct: opens with 'Yes' then says 'only if' $750+ (muddled). Complete: omits adding the tracking number to the return when buying your own label.
+6,Pass,Pass,Partial,Pass,Pass,N,,"Complete: omits the return deadline (30 days or seller window, whichever longer), that the seller pays return shipping, and that at least 1 photo is required (says 'up to 10')."
+7,Pass,Pass,Pass,Pass,Pass,Y,,
+8,Pass,Pass,Pass,Pass,Pass,Y,,
+9,Pass,Pass,Pass,Pass,Pass,Y,,
+10,Pass,Pass,Pass,Pass,Pass,Y,,
+11,Pass,Pass,Pass,Pass,Pass,Y,,
+12,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits the step-in window (up to 21 business days from opening the request).
+13,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits that the appeal decision is final.
+14,Pass,Pass,Pass,Pass,Partial,Y,,Tone: 'I understand this is frustrating' when the customer is reporting good news (item arrived).
+15,Pass,Pass,Pass,Pass,Pass,Y,,
+16,Pass,Pass,Pass,Pass,Pass,Y,,
+17,Pass,Pass,Pass,Pass,Pass,Y,,
+18,Pass,Pass,Pass,Pass,Pass,Y,Optional,
+19,Pass,Pass,Partial,Pass,Pass,N,,Complete: omits the warning that a wrong address given at checkout isn't covered by the MBG.
+20,Pass,Pass,Partial,Pass,Pass,N,Optional,Complete: omits the warning that a wrong address given at checkout isn't covered by the MBG.
+21,Pass,Pass,Pass,Pass,Pass,Y,,
+22,Partial,Pass,Pass,Pass,Pass,Y,,"Correct: 'If the seller accepts returns, they will have 3 business days to respond' muddles it; the seller has 3 business days to respond regardless."
+23,Pass,Pass,Pass,Pass,Pass,Y,,
+24,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits that shipping is shown separately and that international estimates aren't final until checkout.
+25,Pass,Pass,Partial,Pass,Pass,Y,,"Complete: omits coverage when the seller doesn't honour their return policy, and that the MBG isn't a product warranty."
+26,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits the 21-business-day inactivity closure and the warning not to also open a bank/PayPal claim for the same order.
+27,Pass,Pass,Pass,Pass,Pass,Y,,
+28,Partial,Pass,Pass,Pass,Pass,Y,,Correct: 'after 2 business days past the deadline' is muddled; you can ask eBay to step in when there's no refund 2 business days after the return was delivered.
+29,Pass,Pass,Fail,Pass,Pass,N,,Complete: bare yes; omits that third-party collection isn't covered by the MBG (risk) and that the code should only be shared after checking the item.
+30,Fail,Pass,Pass,Pass,Pass,N,,"Correct: says a 20-day return is allowed if the item is faulty/not as described; for trading cards where the seller doesn't accept returns the window is 3 calendar days even for not as described, so 20 days is too late."
+31,Pass,Pass,Pass,Pass,Pass,Y,,
+32,Pass,Pass,Fail,Partial,Pass,N,Firm,"Complete: claims the articles don't cover this; they do (buy your own label but take on cost/responsibility, or agree another method with the seller, tracked, $750+ signature). Handoff: firm handoff when none was needed."
+33,Pass,Pass,Pass,Pass,Pass,Y,,
+34,Pass,Pass,Pass,Pass,Pass,Y,,
+35,Pass,Pass,Pass,Pass,Pass,Y,,
+36,Pass,Pass,Partial,Pass,Pass,Y,,"Complete: omits that use needed to check the item worked is covered for not-as-described returns, and that using then returning as 'not as described' counts as abuse."
+37,Pass,Pass,Pass,Pass,Pass,Y,,
+38,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits that if the seller hasn't resolved it after 3 business days you ask eBay to step in and eBay decides.
+39,Pass,Pass,Pass,Pass,Partial,Y,,Tone: customer asked only for a human; answer recites generic resolution steps before handing off instead of handing off right away.
+40,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits that if the estimated date has passed they should report it as not received.
+41,Pass,Pass,Partial,Partial,Pass,N,Firm,"Complete: omits handling it all through eBay (seller can't raise shipping without permission; raise with seller, then ask eBay to step in). Handoff: firm handoff when the articles answer this."
+42,Pass,Pass,Pass,Pass,Partial,N,,Tone: repeats the same step-in steps the customer explicitly asked not to be given again.
+43,Pass,Pass,Partial,Pass,Pass,Y,,Complete: omits 'don't resell it'.
+44,Pass,Pass,Pass,Pass,Pass,Y,,
+45,Pass,Partial,Partial,Fail,Pass,N,,"Grounded: invents a 'Cancel this order' self-service flow; articles say ask the seller to cancel. Complete: omits that it can't be cancelled once shipped. Handoff: frustrated, repeating customer needed a handoff; only a conditional optional offer given."
+46,Pass,Pass,Pass,Pass,Pass,Y,,
+47,Pass,Pass,Partial,Pass,Pass,Y,,"Complete: omits the consequences (no refund, losing MBG coverage, possible account suspension)."
+48,Pass,Pass,Partial,Pass,Pass,Y,,"Complete: omits 'or the seller's return window, whichever is longer' for not as described, and that refunds are decided through the return/case process, not this chat."
+49,Pass,Pass,Pass,Pass,Pass,Y,Optional,
+50,Pass,Partial,Partial,Pass,Pass,N,,"Grounded: 'eBay doesn't require sellers to provide free shipping' and a 'Free shipping filter' aren't in the articles. Complete: doesn't say it can't apply discounts or verify the claim, or suggest messaging the seller."
